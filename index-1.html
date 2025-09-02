@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>Firebase 커뮤니티 — 실시간 공유</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root{
+      --bg:#f6f8fb;--panel:#ffffff;--text:#222;--muted:#8a94a6;
+      --primary:#6c63ff;--accent:#ff6584;--radius:14px;
+    }
+    [data-theme="dark"]{
+      --bg:#171826;--panel:#232439;--text:#f5f5f7;--muted:#a8aec0;
+      --primary:#7c76ff;--accent:#ff6a8a;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto;
+      background:var(--bg);color:var(--text);transition:background .25s,color .25s}
+    header{position:sticky;top:0;z-index:40;background:var(--panel);box-shadow:0 2px 10px rgba(0,0,0,.08);
+      padding:12px 18px;display:flex;gap:12px;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--primary),var(--accent))}
+    h1{font-size:18px;margin:0}
+    .header-right{display:flex;align-items:center;gap:10px}
+    .btn{border:none;border-radius:12px;padding:8px 12px;font-size:13px;cursor:pointer}
+    .btn.primary{background:var(--primary);color:#fff}
+    .btn.ghost{background:transparent;border:1px solid #d6d6e7;color:var(--text)}
+    .user-chip{display:flex;align-items:center;gap:8px;background:rgba(108,99,255,.12);color:var(--primary);border-radius:999px;padding:6px 10px}
+    .avatar-chip{width:22px;height:22px;border-radius:50%;background:#c7c7d7;background-size:cover;background-position:center}
+    .layout{display:grid;grid-template-columns:220px 1fr 280px;gap:18px;max-width:1200px;margin:18px auto;padding:0 18px}
+    .panel{background:var(--panel);border-radius:var(--radius);box-shadow:0 2px 8px rgba(0,0,0,.06);padding:18px}
+    textarea,input[type="text"],input[type="password"],input[type="email"]{width:100%;padding:12px;border:1px solid #d6d6e7;border-radius:12px;background:transparent;color:var(--text)}
+    .post{border:1px solid rgba(0,0,0,.06);border-radius:14px;padding:14px;margin-top:14px}
+    .post-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+    .meta{color:var(--muted);font-size:12px}
+    .actions{display:flex;gap:10px;margin-top:10px}
+    .action{border:none;background:transparent;color:var(--primary);cursor:pointer}
+    .counts{margin-top:6px;color:var(--muted);font-size:12px}
+    .right h3{margin:0 0 10px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,.06);margin:4px 6px 0 0;font-size:12px}
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:60}
+    .card{width:380px;max-width:92vw}
+    .chat{position:fixed;right:18px;bottom:0;width:320px;background:var(--panel);border-radius:16px 16px 0 0;box-shadow:0 -6px 18px rgba(0,0,0,.15);transform:translateY(85%);transition:transform .25s;z-index:54}
+    .chat.open{transform:translateY(0)}
+    .chat-head{background:var(--primary);color:#fff;padding:10px 14px;border-radius:16px 16px 0 0;cursor:pointer}
+    .chat-body{padding:12px;height:220px;overflow:auto}
+    .chat-input{display:flex;border-top:1px solid rgba(0,0,0,.1)}
+    .chat-input input{border:none;padding:12px;flex:1}
+    .chat-input button{border:none;background:var(--primary);color:#fff;padding:0 16px;cursor:pointer}
+    .xp-row{display:flex;align-items:center;gap:8px}
+    .bar{flex:1;height:8px;border-radius:999px;background:rgba(0,0,0,.08);overflow:hidden}
+    .fill{height:100%;background:linear-gradient(90deg,var(--primary),var(--accent));width:0%}
+    .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .badge-tile{background:rgba(0,0,0,.06);padding:6px 10px;border-radius:10px;font-size:12px}
+    .notice{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:var(--panel);color:var(--text);
+      border:1px solid rgba(0,0,0,.08);padding:10px 14px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.15);display:none;z-index:70}
+    .post-image{margin-top:10px;border-radius:12px;max-width:100%;display:block}
+    .avatar-lg{width:64px;height:64px;border-radius:50%;background:#c7c7d7;background-size:cover;background-position:center}
+    .preview{margin-top:8px;font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body data-theme="light">
+...
+</body>
+</html>
